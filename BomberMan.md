@@ -11,7 +11,7 @@
 
   * [IntelliJ IDEA](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#intellij-idea)
 
-  ** [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#visual-paradigm)
+  * [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#visual-paradigm)
 
 3.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
 
