@@ -13,7 +13,9 @@
 
   * [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#visual-paradigm)
 
-3.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
+3.  **[Dělba práce](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
+
+4.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
 
 ## **Úvod**
 
@@ -42,6 +44,18 @@ IntelliJ IDEA je integrované vývojové prostředí tj. software usnadňující
 ### **Visual Paradigm**
 
 Visual Paradigm je webová aplikace k vytvoření UML diagramu. Poskytuje grafický editor, s jehož pomocí jsme sestavily třídový diagram (k dispozici [zde](https://github.com/MichaelaGuth/BomberMan/wiki/UML-Class-diagram)).
+
+## **Náročnost kódu**
+
+Nejnáročnější částí kódu bylo dozajista naprogramování výbuchu bomby, vytvoření animací a celkové rozvržení funkcí hry. Zbylé části kódu lze zařadit do kategorie střední a lehké náročnosti.
+
+## **Dělba práce**
+
+Dělba práce na semestrálním projektu Bomberman v rámci předmětu Programování v JAVA byla rozdělena mezi autory následovně:
+
+* **Michaela Guthová:** Vymyslela herní logiku a naprogramovala *Game*, *Player* a *Bomb*.
+
+* **Magdaléna Felčárková:** Vytvořila podobu a kód oken *Menu*, *Score* a *Tutorial*. Do hry pak přispěla naprogramováním *Buffs*.
 
 ## **Autoři**
 
