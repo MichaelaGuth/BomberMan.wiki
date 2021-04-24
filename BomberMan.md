@@ -1,29 +1,19 @@
 ## **Obsah:**
-1.  **[Úvod](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#%C3%9Avod)**
+1.  **[Úvod](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#%C3%9Avod)**
 
-2.  **[Gameplay](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#gameplay)**
+2.  **[Použité technologie](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#pou%C5%BEit%C3%A9-technologie)**
 
- *  [Speciální efekty](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#speci%C3%A1ln%C3%AD-efekty)
+  * [Programovací jazyk JAVA](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#programovac%C3%AD-jazyk-java)
 
-3.  **[Manuál](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#manu%C3%A1l)**
+  * [JavaFX](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#javafx)
 
-*  [Ovládání pro 1 hráče](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-1-hr%C3%A1%C4%8De)
+  * [JavaFX Scene Builder](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#javafx-scene-builder)
 
-*  [Ovládání pro 2 hráče](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-2-hr%C3%A1%C4%8De)
+  * [IntelliJ IDEA](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#intellij-idea)
 
-4.  **[Použité technologie](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#pou%C5%BEit%C3%A9-technologie)**
+  ** [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#visual-paradigm)
 
-  * [Programovací jazyk JAVA](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#programovac%C3%AD-jazyk-java)
-
-  * [JavaFX](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#javafx)
-
-  * [JavaFX Scene Builder](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#javafx-scene-builder)
-
-  * [IntelliJ IDEA](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#intellij-idea)
-
-  * [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#visual-paradigm)
-
-5.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#auto%C5%99i)**
+3.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
 
 ## **Úvod**
 
