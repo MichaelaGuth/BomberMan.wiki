@@ -5,7 +5,7 @@
 
 2.  **[Gameplay](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#gameplay)**
 
-* *  [Speciální efekty](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#speci%C3%A1ln%C3%AD-efekty)
+ *  [Speciální efekty](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#speci%C3%A1ln%C3%AD-efekty)
 
 3.  **[Manuál](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#manu%C3%A1l)**
 
