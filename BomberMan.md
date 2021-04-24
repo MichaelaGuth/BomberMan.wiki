@@ -50,3 +50,33 @@ Speciální efekty, které může hráč sebrat, se na mapě příležitostně o
 *  *Life Up:* Hráč dostane jeden život navíc.
 
 *  *Life Down:* Hráči je ubrán jeden život.
+
+## **Použité technologie**
+
+### **Programovací jazyk JAVA**
+
+Java je jeden z nejvíce používaných programovacích jazyků v současnosti a to zejména kvůli snadné přenositelnosti aplikace mezi různými operačními systémy. Avšak pro spuštění Java aplikace potřebujeme mít nainstalováno JRE (Java Runtime Environment), což je běhové prostředí, které obsahuje virtuální stroj. Jedná se o objektově orientovaný jazyk původně vytvořený společností Sun Microsystems roku 1995. Nyní je vyvíjena společností Oracle. Do určité míry tento jazyk vychází ze syntaxe C++.
+
+### **JavaFX**
+ 
+Původně JavaFX vznikla k vývoji RIA aplikací jako konkurence k technologiím Adobe Flash a především Microsoft Silverlight. V dnešní době slouží především k vývoji desktopových aplikací v jazyce Java namísto starší knihovny Swing. S dalším vývojem se však nejspíš nepočítá, protože společnost Oracle se spíše zaměřuje na využití Javy na serveru.
+
+### **JavaFX Scene Builder**
+
+JavaFX Scene Builder je nástroj pro vytváření grafického uživatelského rozhraní. Vývojář má stálý náhled na to, jak bude jeho aplikace vypadat a proto pouze vkládá různé komponenty podle libosti. Výsledný FXML kód se vytváří v pozadí automaticky.
+
+### **IntelliJ IDEA**
+
+IntelliJ IDEA je integrované vývojové prostředí tj. software usnadňující práci programátorů pro jazyky běžící nad Java Virtual Machine. Toto prostředí automaticky kontroluje syntaxi, umožňuje pokročilé možnosti refaktoringu a automatické doplňování a generování kódu. Je možné používat komunitní verzi, která je zcela zdarma.
+
+### **Visual Paradigm**
+
+Visual Paradigm je webová aplikace k vytvoření UML diagramu. Poskytuje grafický editor, s jehož pomocí jsme sestavily třídový diagram (k dispozici [zde](UML Class diagram)).
+
+## **Autoři**
+
+*  Michaela Guthová
+
+*  Magdaléna Felčárková
+
+Dělba práce na projektu k dispozici [zde](Dělba práce).
