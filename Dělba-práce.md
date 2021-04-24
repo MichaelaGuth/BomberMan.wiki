@@ -4,9 +4,9 @@ Přejít zpět na [Hlavní stranu](https://github.com/MichaelaGuth/BomberMan/wik
 
 ## **Obsah**
 
-1.  **[Náročnost kódu]()**
+1.  **[Náročnost kódu](https://github.com/MichaelaGuth/BomberMan/wiki/D%C4%9Blba-pr%C3%A1ce#n%C3%A1ro%C4%8Dnost-k%C3%B3du)**
 
-2.  **[Dělba práce]()**
+2.  **[Dělba práce](https://github.com/MichaelaGuth/BomberMan/wiki/D%C4%9Blba-pr%C3%A1ce#d%C4%9Blba-pr%C3%A1ce)**
 
 ## **Náročnost kódu**
 
