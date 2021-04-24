@@ -1,7 +1,7 @@
 # **Uživatelská příručka**
 
 ## **Obsah:**
-1.  **[Úvod](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#%C3%BAvod)**
+1.  **[Úvod](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#%C3%9Avod)**
 
 2.  **[Gameplay](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#gameplay)**
 
