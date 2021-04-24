@@ -3,7 +3,7 @@
 ## **Obsah:**
 1.  **[Úvod](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#%C3%9Avod)**
 
-2.  **[Gameplay](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#gameplay)**
+2.  **[Gameplay](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#gameplay)**
 
 *  [Speciální efekty]( https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#speci%C3%A1ln%C3%AD-efekty)
 
