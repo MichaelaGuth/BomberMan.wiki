@@ -41,7 +41,7 @@ IntelliJ IDEA je integrované vývojové prostředí tj. software usnadňující
 
 ### **Visual Paradigm**
 
-Visual Paradigm je webová aplikace k vytvoření UML diagramu. Poskytuje grafický editor, s jehož pomocí jsme sestavily třídový diagram (k dispozici [zde](UML Class diagram)).
+Visual Paradigm je webová aplikace k vytvoření UML diagramu. Poskytuje grafický editor, s jehož pomocí jsme sestavily třídový diagram (k dispozici [zde](https://github.com/MichaelaGuth/BomberMan/wiki/UML-Class-diagram)).
 
 ## **Autoři**
 
@@ -49,4 +49,4 @@ Visual Paradigm je webová aplikace k vytvoření UML diagramu. Poskytuje grafic
 
 *  Magdaléna Felčárková
 
-Dělba práce na projektu k dispozici [zde](Dělba práce).
+Dělba práce na projektu k dispozici [zde](https://github.com/MichaelaGuth/BomberMan/wiki/D%C4%9Blba-pr%C3%A1ce).
