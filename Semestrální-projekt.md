@@ -64,5 +64,3 @@ Dělba práce na semestrálním projektu Bomberman v rámci předmětu Programov
 *  Michaela Guthová
 
 *  Magdaléna Felčárková
-
-Dělba práce na projektu k dispozici [zde](https://github.com/MichaelaGuth/BomberMan/wiki/D%C4%9Blba-pr%C3%A1ce).
