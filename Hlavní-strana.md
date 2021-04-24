@@ -5,27 +5,27 @@
 
 2.  **[Gameplay](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#gameplay)**
 
-*  [Speciální efekty]( https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#speci%C3%A1ln%C3%AD-efekty)
+* *  [Speciální efekty](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#speci%C3%A1ln%C3%AD-efekty)
 
-3.  **[Manuál](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#manu%C3%A1l)**
+3.  **[Manuál](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#manu%C3%A1l)**
 
-*  [Ovládání pro 1 hráče]( https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-1-hr%C3%A1%C4%8De)
+*  [Ovládání pro 1 hráče](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-1-hr%C3%A1%C4%8De)
 
-*  [Ovládání pro 2 hráče](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-2-hr%C3%A1%C4%8De)
+*  [Ovládání pro 2 hráče](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#ovl%C3%A1d%C3%A1n%C3%AD-pro-2-hr%C3%A1%C4%8De)
 
-4.  **[Použité technologie](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#pou%C5%BEit%C3%A9-technologie)**
+4.  **[Použité technologie](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#pou%C5%BEit%C3%A9-technologie)**
 
-  * [Programovací jazyk JAVA](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#pou%C5%BEit%C3%A9-technologie)
+  * [Programovací jazyk JAVA](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#programovac%C3%AD-jazyk-java)
 
-  * [JavaFX](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#javafx)
+  * [JavaFX](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#javafx)
 
-  * [JavaFX Scene Builder](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#javafx-scene-builder)
+  * [JavaFX Scene Builder](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#javafx-scene-builder)
 
-  * [IntelliJ IDEA](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#intellij-idea)
+  * [IntelliJ IDEA](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#intellij-idea)
 
-  * [Visual Paradigm](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#visual-paradigm)
+  * [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#visual-paradigm)
 
-5.  **[Autoři](https://gitlab.fel.cvut.cz/B192_B0B36PJV/guthomic/-/wikis/Hlavní-strana#auto%C5%99i)**
+5.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/Hlavn%C3%AD-strana#auto%C5%99i)**
 
 ## **Úvod**
 
