@@ -13,9 +13,11 @@
 
   * [Visual Paradigm](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#visual-paradigm)
 
-3.  **[Dělba práce](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
+3.  **[Náročnost](https://github.com/MichaelaGuth/BomberMan/wiki/Semestr%C3%A1ln%C3%AD-projekt#n%C3%A1ro%C4%8Dnost-k%C3%B3du)**
 
-4.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
+4.  **[Dělba práce](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
+
+5.  **[Autoři](https://github.com/MichaelaGuth/BomberMan/wiki/BomberMan#auto%C5%99i)**
 
 ## **Úvod**
 
